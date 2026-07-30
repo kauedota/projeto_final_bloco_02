@@ -2,7 +2,7 @@ package com.generation.farmacia.model;
 
 import java.math.BigDecimal;
 
-import org.hibernate.validator.constraints.URL;
+// import org.hibernate.validator.constraints.URL;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
