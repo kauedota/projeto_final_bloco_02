@@ -1,0 +1,16 @@
+# Build
+target/
+*.class
+
+# IDEs
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+.vscode/
+
+# Sistema
+*.log
+*.tmp
+*.swp
